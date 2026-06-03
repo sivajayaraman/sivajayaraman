@@ -70,10 +70,6 @@ Previously built data intelligence features at **Zoho CRM** — turning raw CRM 
 - Learning Traefik Proxy — building a demo with AWS VMs + load balancer + UI
 - Based in Bengaluru
 
-## 📊 Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sivajayaraman&show_icons=true&theme=default&hide_border=true&count_private=true)
-
 ---
 
 <div align="center">
