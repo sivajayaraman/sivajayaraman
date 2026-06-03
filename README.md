@@ -76,4 +76,8 @@ Previously built data intelligence features at **Zoho CRM** — turning raw CRM 
 
 ---
 
-*I write code that provisions clouds and keeps secrets safe. Sometimes both at the same time.*
+<div align="center">
+  <i>I write code that provisions clouds and keeps secrets safe. Sometimes both at the same time.</i>
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=sivajayaraman&label=Profile%20views&color=0e75b6&style=flat" alt="Profile visitor" />
+</div>
