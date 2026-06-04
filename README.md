@@ -1,4 +1,4 @@
-# Hey, I'm Siva 👋
+# Hey, I'm Siva 👋 
 
 [![LinkedIn](https://img.shields.io/badge/-sivark12-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sivark12/)
 [![GitHub](https://img.shields.io/github/followers/sivajayaraman?label=follow&style=social)](https://github.com/sivajayaraman)
@@ -18,22 +18,24 @@ Previously built data intelligence features at **Zoho CRM** — turning raw CRM 
 [![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
 [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
+[![Apache Kafka](https://img.shields.io/badge/-Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)](https://kafka.apache.org)
 
 [![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=white)](https://aws.amazon.com)
 [![Azure](https://img.shields.io/badge/-Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://azure.microsoft.com)
 [![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
+[![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org)
 [![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)
 
 [![Vault](https://img.shields.io/badge/-Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black)](https://www.vaultproject.io)
 [![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://www.terraform.io)
+[![HCP](https://img.shields.io/badge/-HCP-000000?style=for-the-badge&logo=hashicorp&logoColor=white)](https://cloud.hashicorp.com)
 [![Packer](https://img.shields.io/badge/-Packer-02A8EF?style=for-the-badge&logo=packer&logoColor=white)](https://www.packer.io)
 [![Nomad](https://img.shields.io/badge/-Nomad-00CA8E?style=for-the-badge&logo=nomad&logoColor=white)](https://www.nomadproject.io)
-[![HCP](https://img.shields.io/badge/-HCP-000000?style=for-the-badge&logo=hashicorp&logoColor=white)](https://cloud.hashicorp.com)
+[![Boundary](https://img.shields.io/badge/-Boundary-F24C53?style=for-the-badge&logo=hashicorp&logoColor=white)](https://www.boundaryproject.io)
 
 [![Datadog](https://img.shields.io/badge/-Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)](https://www.datadoghq.com)
 [![Okta](https://img.shields.io/badge/-Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)](https://www.okta.com)
-[![Boundary](https://img.shields.io/badge/-Boundary-F24C53?style=for-the-badge&logo=hashicorp&logoColor=white)](https://www.boundaryproject.io)
 [![LaunchDarkly](https://img.shields.io/badge/-LaunchDarkly-3DD6F5?style=for-the-badge&logo=launchdarkly&logoColor=black)](https://launchdarkly.com)
 
 [![GitHub Copilot](https://img.shields.io/badge/-GitHub_Copilot-000000?style=for-the-badge&logo=github-copilot&logoColor=white)](https://github.com/features/copilot)
@@ -72,14 +74,13 @@ Previously built data intelligence features at **Zoho CRM** — turning raw CRM 
 ## 🌱 Currently
 
 - Shipping HCP Vault Dedicated at HashiCorp
-- Tinkering with Vault licensing automation, Terraform plugin caches, and WIF
+- Tinkering with Vault licensing automation, Terraform plugin caches and Gateways
 - Learning Traefik Proxy — building a demo with AWS VMs + load balancer + UI
-- Based in Bengaluru
 
 ---
 
 <div align="center">
-  <i>I write code that provisions clouds and keeps secrets safe. Sometimes both at the same time.</i>
+  <i>I write code that provisions clouds, keeps secrets safe and provides secure connection to them. Sometimes all at the same time.</i>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=sivajayaraman&label=Profile%20views&color=0e75b6&style=flat" alt="Profile visitor" />
 </div>
