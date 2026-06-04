@@ -33,6 +33,12 @@ Previously built data intelligence features at **Zoho CRM** — turning raw CRM 
 
 [![Datadog](https://img.shields.io/badge/-Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)](https://www.datadoghq.com)
 [![Okta](https://img.shields.io/badge/-Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)](https://www.okta.com)
+[![Boundary](https://img.shields.io/badge/-Boundary-F24C53?style=for-the-badge&logo=hashicorp&logoColor=white)](https://www.boundaryproject.io)
+[![LaunchDarkly](https://img.shields.io/badge/-LaunchDarkly-3DD6F5?style=for-the-badge&logo=launchdarkly&logoColor=black)](https://launchdarkly.com)
+
+[![GitHub Copilot](https://img.shields.io/badge/-GitHub_Copilot-000000?style=for-the-badge&logo=github-copilot&logoColor=white)](https://github.com/features/copilot)
+[![ChatGPT](https://img.shields.io/badge/-ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)](https://chat.openai.com)
+[![Perplexity](https://img.shields.io/badge/-Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)](https://www.perplexity.ai)
 
 ## 💼 What I Do at HashiCorp
 
